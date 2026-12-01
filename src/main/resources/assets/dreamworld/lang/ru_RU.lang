@@ -1,0 +1,26 @@
+tile.dreamworld.chunk_loader.name=Прогрузчик чанков
+tile.dreamworld.chunk_loader.1x1.name=Прогрузчик чанков (1x1)
+tile.dreamworld.chunk_loader.3x3.name=Прогрузчик чанков (3x3)
+tile.dreamworld.chunk_loader.5x5.name=Прогрузчик чанков (5x5)
+tile.dreamworld.chunk_loader.7x7.name=Прогрузчик чанков (7x7)
+
+item.dreamworld.chunk_loader.serial=Серийный номер: %s
+item.dreamworld.chunk_loader.owner=Владелец: %s
+
+gui.dreamworld.chunk_loader.title=Прогрузчик чанков
+gui.dreamworld.chunk_loader.variant=Площадь: %s (%s чанков)
+gui.dreamworld.chunk_loader.serial=Серийный номер: %s
+gui.dreamworld.chunk_loader.owner=Владелец: %s
+gui.dreamworld.chunk_loader.status=Статус
+gui.dreamworld.chunk_loader.active=Активен
+gui.dreamworld.chunk_loader.inactive=Неактивен
+gui.dreamworld.chunk_loader.turn_on=Включить
+gui.dreamworld.chunk_loader.turn_off=Выключить
+gui.dreamworld.chunk_loader.reason.unplaced=Не установлен
+gui.dreamworld.chunk_loader.reason.offline=Владелец офлайн
+gui.dreamworld.chunk_loader.reason.inactive=Владелец неактивен
+gui.dreamworld.chunk_loader.reason.admin=Отключён администратором
+gui.dreamworld.chunk_loader.reason.duplicate=Дубликат serial
+gui.dreamworld.chunk_loader.reason.dimension=Отключён в этом измерении
+gui.dreamworld.chunk_loader.reason.limit=Достигнут лимит чанков
+gui.dreamworld.chunk_loader.reason.disabled=Отключён владельцем

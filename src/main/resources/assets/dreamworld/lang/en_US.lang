@@ -1,0 +1,26 @@
+tile.dreamworld.chunk_loader.name=Chunk Loader
+tile.dreamworld.chunk_loader.1x1.name=Chunk Loader (1x1)
+tile.dreamworld.chunk_loader.3x3.name=Chunk Loader (3x3)
+tile.dreamworld.chunk_loader.5x5.name=Chunk Loader (5x5)
+tile.dreamworld.chunk_loader.7x7.name=Chunk Loader (7x7)
+
+item.dreamworld.chunk_loader.serial=Serial: %s
+item.dreamworld.chunk_loader.owner=Owner: %s
+
+gui.dreamworld.chunk_loader.title=Chunk Loader
+gui.dreamworld.chunk_loader.variant=Area: %s (%s chunks)
+gui.dreamworld.chunk_loader.serial=Serial: %s
+gui.dreamworld.chunk_loader.owner=Owner: %s
+gui.dreamworld.chunk_loader.status=Status
+gui.dreamworld.chunk_loader.active=Active
+gui.dreamworld.chunk_loader.inactive=Inactive
+gui.dreamworld.chunk_loader.turn_on=Turn on
+gui.dreamworld.chunk_loader.turn_off=Turn off
+gui.dreamworld.chunk_loader.reason.unplaced=Not placed
+gui.dreamworld.chunk_loader.reason.offline=Owner is offline
+gui.dreamworld.chunk_loader.reason.inactive=Owner is inactive
+gui.dreamworld.chunk_loader.reason.admin=Disabled by admin
+gui.dreamworld.chunk_loader.reason.duplicate=Duplicate serial
+gui.dreamworld.chunk_loader.reason.dimension=Disabled in this dimension
+gui.dreamworld.chunk_loader.reason.limit=Chunk limit reached
+gui.dreamworld.chunk_loader.reason.disabled=Disabled by owner
